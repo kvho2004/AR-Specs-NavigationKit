@@ -1,0 +1,55 @@
+studioVersion:
+  major: 5
+  minor: 24
+  patch: 1
+  build: 26100516
+  type: Public
+coreVersion: 377
+clientVersion: 14.21
+updateCheckpoint: 107
+sceneId: 0a1ccb1a-fe88-4fbb-9883-e3af3c75fd99
+metaInfo:
+  hints:
+    []
+  tags:
+    []
+  lensName: NavigationKit
+  lensDescriptors:
+    - AI_MUTATED
+    - EXPERIMENTAL_API
+  lensApplicableContext:
+    - live_camera
+    - reply_camera
+    - video_chat
+  lensApplicability:
+    - Front
+    - Back
+  lensClientCompatibilities:
+    - Spectacles
+  platformBundlesEnabled: false
+  iconHash: ""
+  videoPreviewHash: ""
+  localizationsHash: ""
+  fromTemplateName: Navigation Kit
+  fromTemplateUrl: Lens Studio 5.24.1.26100516
+  activationCamera: Front
+  sourceMapEnabled: false
+  shaderCacheInvalidationEnabled: false
+  usingMinClientVersions: false
+  androidMinClientVersion:
+    major: 0
+    minor: 0
+    patch: 0
+    build: 0
+  iOSMinClientVersion:
+    major: 0
+    minor: 0
+    patch: 0
+    build: 0
+  documentId: 31c187f0-a3f3-43ef-a58e-30b2c19403a5
+  originalDocumentId: df700adb-0d22-476c-83e4-55005cfecb6e
+  packageId: ""
+  packageVersion: ""
+  spkPrivilegeLevel: Generic
+  gluboEnabled: false
+targetPlatform: Spectacles
